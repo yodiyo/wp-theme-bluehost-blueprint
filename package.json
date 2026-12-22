@@ -23,12 +23,12 @@
   },
   "homepage": "https://github.com/newfold-labs/wp-theme-bluehost-blueprint#readme",
   "devDependencies": {
-    "@wordpress/env": "^10.21.0",
-    "cssnano": "^7.0.6",
+    "@wordpress/env": "^12.4.1",
+    "cssnano": "^10.2.0",
     "dir-archiver": "^2.1.0",
     "fast-glob": "^3.2.7",
     "npm-watch": "^0.13.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.35",
     "postcss-cli": "^11.0.1",
     "stylelint": "^16.18.0",
     "stylelint-config-recommended": "^16.0.0"
